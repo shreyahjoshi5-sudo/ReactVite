@@ -25,7 +25,7 @@ a:hover {
 body {
   margin: 0;
   display: flex;
-  place-items: center;
+  
   min-width: 320px;
   min-height: 100vh;
 }
@@ -65,4 +65,23 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+}
+.Card{
+  background-color: white;
+  border-radius: 10px;
+}
+.Navbar{
+  background-color:rgb(89, 89, 91);
+  border-radius: 10px;
+  width:265%;
+  height:60px;
+
+}
+.Navbar ul{
+  display: flex;
+  list-style: none;
+  gap:340px;
+}
+.Navbar ul li{
+  color: turquoise;
 }
